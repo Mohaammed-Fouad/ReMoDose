@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Live demo · ReMoDose</title>
+  <meta name="description" content="Interactive ReMoDose demo: choose a drug and a genotype and see the prescription alert and suggested dose.">
+  <meta name="theme-color" content="#14213D">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Live demo · ReMoDose">
+  <meta property="og:description" content="Interactive ReMoDose demo: choose a drug and a genotype and see the prescription alert and suggested dose.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="index.html" class="logo" aria-label="ReMoDose home"><svg viewBox="0 0 26 26" aria-hidden="true"><rect width="26" height="26" rx="7" fill="#4FD1C5"/><path d="M8.5 5c0 6.5 9 9.5 9 16M17.5 5c0 6.5-9 9.5-9 16" stroke="#14213D" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M10 9h6M10 17h6" stroke="#14213D" stroke-width="1.6" stroke-linecap="round"/></svg><span class="logo-text">ReMo<span>Dose</span></span></a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav id="nav" class="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="science.html">Science</a>
+      <a href="demo.html" aria-current="page">Demo</a>
+      <a href="business.html">Business</a>
+      <a href="team.html">Team</a>
+      <a href="team.html#contact" class="btn btn-teal btn-sm">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="wrap page-hero" style="padding-bottom:56px">
+    <p class="eyebrow">Live demo</p>
+    <h1 class="h-xl">Write a prescription. Watch it get checked.</h1>
+    <p class="lede">Pick a drug and the patient’s genotype. The alert, the dose and the explanation update the way they would in the doctor’s software.</p>
+  </section>
+
+  <section class="wrap" style="padding-bottom:110px">
+    <div class="demo">
+      <form class="panel" id="demo-form" onsubmit="return false">
+        <div>
+          <p class="field-label" id="drug-label">1 · Drug prescribed</p>
+          <div class="seg" role="radiogroup" aria-labelledby="drug-label" id="drug-seg"></div>
+        </div>
+        <div>
+          <p class="field-label" id="geno-label">2 · Patient genotype <span class="mono" id="gene-name"></span></p>
+          <div class="seg" role="radiogroup" aria-labelledby="geno-label" id="geno-seg"></div>
+        </div>
+        <div id="rare-box" hidden>
+          <p class="field-label">3 · Which test read the DNA?</p>
+          <div class="compare-toggle">
+            <button type="button" id="t-std" aria-pressed="false">Standard panel</button>
+            <button type="button" id="t-us" aria-pressed="true">ReMoDose</button>
+          </div>
+        </div>
+        <p class="disclaimer">Recommendations are simplified from CPIC guidelines for demonstration. Not for clinical use.</p>
+      </form>
+
+      <div class="demo-out">
+        <div class="rx" aria-live="polite">
+          <div class="rx-bar"><i></i><i></i><i></i><span>Prescribing software</span></div>
+          <div class="rx-body">
+            <div class="rx-patient"><span id="o-patient"></span><span class="mono" id="o-geno"></span></div>
+            <p class="rx-line">Prescription: <b id="o-rx"></b></p>
+            <div class="alert" id="o-alert">
+              <p class="alert-title"><span class="pulse" id="o-pulse"></span><span id="o-title"></span></p>
+              <p id="o-text"></p>
+            </div>
+            <div class="rx-suggest"><span id="o-sugg-label">Suggested</span><strong id="o-sugg"></strong></div>
+            <div class="rx-actions"><span class="fake-btn primary" id="o-btn"></span><span class="fake-btn ghost">Override</span></div>
+            <p class="rx-src" id="o-src"></p>
+          </div>
+        </div>
+        <p class="explain" id="o-explain"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <a href="index.html" class="logo" aria-label="ReMoDose home"><svg viewBox="0 0 26 26" aria-hidden="true"><rect width="26" height="26" rx="7" fill="#4FD1C5"/><path d="M8.5 5c0 6.5 9 9.5 9 16M17.5 5c0 6.5-9 9.5-9 16" stroke="#14213D" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M10 9h6M10 17h6" stroke="#14213D" stroke-width="1.6" stroke-linecap="round"/></svg><span class="logo-text">ReMo<span>Dose</span></span></a>
+      <p style="margin-top:14px; max-width:320px">A genetic passport for medicines. Sequence once, every prescription checked for life.</p>
+    </div>
+    <div>
+      <h4>Pages</h4>
+      <ul>
+        <li><a href="science.html">Science</a></li>
+        <li><a href="demo.html">Live demo</a></li>
+        <li><a href="business.html">Market &amp; business</a></li>
+        <li><a href="team.html">Team</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:fouad.mohammed@etu.u-paris.fr">fouad.mohammed@etu.u-paris.fr</a></li>
+        <li><a href="mailto:remi.hocquet-martin@etu.u-paris.fr">remi.hocquet-martin@etu.u-paris.fr</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <span>© 2026 ReMoDose · Paris · Student start-up project, MSc In Silico Drug Design, Université Paris Cité</span>
+    <span class="mono">Not CE-marked · For demonstration only</span>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+<script src="assets/demo.js"></script>
+</body>
+</html>

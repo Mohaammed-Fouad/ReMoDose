@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Science · ReMoDose</title>
+  <meta name="description" content="The pharmacogenes ReMoDose reads, how our AI predicts the effect of rare variants, and how alerts reach the doctor at prescription.">
+  <meta name="theme-color" content="#14213D">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Science · ReMoDose">
+  <meta property="og:description" content="The pharmacogenes ReMoDose reads, how our AI predicts the effect of rare variants, and how alerts reach the doctor at prescription.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="index.html" class="logo" aria-label="ReMoDose home"><svg viewBox="0 0 26 26" aria-hidden="true"><rect width="26" height="26" rx="7" fill="#4FD1C5"/><path d="M8.5 5c0 6.5 9 9.5 9 16M17.5 5c0 6.5-9 9.5-9 16" stroke="#14213D" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M10 9h6M10 17h6" stroke="#14213D" stroke-width="1.6" stroke-linecap="round"/></svg><span class="logo-text">ReMo<span>Dose</span></span></a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav id="nav" class="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="science.html" aria-current="page">Science</a>
+      <a href="demo.html">Demo</a>
+      <a href="business.html">Business</a>
+      <a href="team.html">Team</a>
+      <a href="team.html#contact" class="btn btn-teal btn-sm">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="wrap page-hero">
+    <p class="eyebrow">The science</p>
+    <h1 class="h-xl">Your DNA decides what a drug does to you.</h1>
+    <p class="lede">A handful of genes control how the body activates, breaks down and reacts to common medicines. Read them once, and every future prescription can be checked against them.</p>
+  </section>
+
+  <section class="white">
+    <div class="wrap section">
+      <div class="head">
+        <div><p class="eyebrow">What we read</p><h2 class="h-lg">The genes behind the most common drug problems.</h2></div>
+        <p>Each gene has an international, evidence-based dosing guideline from CPIC (Clinical Pharmacogenetics Implementation Consortium).</p>
+      </div>
+      <div class="table-scroll">
+        <table class="compare gene-table">
+          <thead><tr><th scope="col">Gene</th><th scope="col">What it does</th><th scope="col">Drugs affected (examples)</th><th scope="col">Specialty</th></tr></thead>
+          <tbody>
+            <tr><td>DPYD</td><td>Breaks down fluoropyrimidine chemotherapy</td><td>5-FU, capecitabine</td><td>Oncology · at launch</td></tr>
+            <tr><td>CYP2C19</td><td>Activates or clears several drugs</td><td>clopidogrel, citalopram, escitalopram</td><td>Cardiology, psychiatry</td></tr>
+            <tr><td>CYP2D6</td><td>Activates or clears about a quarter of common drugs</td><td>codeine, tramadol, many antidepressants</td><td>Psychiatry, pain</td></tr>
+            <tr><td>TPMT</td><td>Inactivates thiopurine immunosuppressants</td><td>azathioprine, mercaptopurine</td><td>Gastroenterology, haematology</td></tr>
+            <tr><td>HLA-B</td><td>Immune recognition: some alleles trigger severe reactions</td><td>abacavir, carbamazepine</td><td>Infectious disease, neurology</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="source">Source: CPIC guidelines, cpicpgx.org.</p>
+    </div>
+  </section>
+
+  <section class="dark">
+    <div class="wrap section">
+      <div class="head">
+        <div><p class="eyebrow">Our difference</p><h2 class="h-lg">Where today’s tests stop, <span class="teal">our model starts.</span></h2></div>
+        <p>Standard panels look up a list of known variants. A variant that isn’t on the list is reported as “normal”, even when it breaks the enzyme.</p>
+      </div>
+      <ol class="pipeline" data-reveal>
+        <li><p class="k">01 · Detect</p><h3>Find the variant</h3><p>Sequencing reveals a variant that no commercial panel lists.</p></li>
+        <li><p class="k">02 · Model</p><h3>Build the protein</h3><p>Predict the 3D structure of the enzyme carrying that variant.</p></li>
+        <li><p class="k">03 · Simulate</p><h3>Test the fit</h3><p>Molecular docking and stability analysis: does the drug still fit the active site? Does the enzyme still fold?</p></li>
+        <li><p class="k">04 · Score</p><h3>Translate to a dose</h3><p>A predicted activity level, converted into the phenotype CPIC guidelines use.</p></li>
+      </ol>
+      <p class="source">These are the methods we train in during our MSc in In Silico Drug Design. The variant model will be validated clinically in our pilot study.</p>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="grid-2" style="align-items:center; gap:56px">
+      <div>
+        <p class="eyebrow">At the right moment</p>
+        <h2 class="h-lg">Not another report. An answer.</h2>
+        <p class="lede" style="margin-top:22px">Today, results end up as a PDF lost in the medical file. ReMoDose speaks inside the prescribing software, at the exact moment the doctor prescribes, with a dose or an alternative.</p>
+        <div class="actions"><a href="demo.html" class="btn btn-navy">Try it yourself <span class="arrow" aria-hidden="true">→</span></a></div>
+      </div>
+      <div class="rx" role="img" aria-label="Prescribing software showing a ReMoDose alert for clopidogrel">
+        <div class="rx-bar"><i></i><i></i><i></i><span>Prescribing software</span></div>
+        <div class="rx-body">
+          <div class="rx-patient"><span>Mr D., 64 · after stent</span><span class="mono">CYP2C19 *2/*2</span></div>
+          <p class="rx-line">Prescription: <b>clopidogrel 75 mg / day</b></p>
+          <div class="alert">
+            <p class="alert-title"><span class="pulse"></span>ReMoDose alert: reduced efficacy</p>
+            <p>CYP2C19 poor metabolizer. This patient barely activates the drug.</p>
+          </div>
+          <div class="rx-suggest"><span>Suggested alternative</span><strong>prasugrel or ticagrelor</strong></div>
+          <div class="rx-actions"><span class="fake-btn primary">Switch prescription</span><span class="fake-btn ghost">Override</span></div>
+          <p class="rx-src">Source: CPIC guideline · CYP2C19 / clopidogrel</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="white">
+    <div class="wrap section-sm">
+      <div class="table-scroll">
+        <table class="compare">
+          <thead><tr><th scope="col"><span class="sr-only">Criterion</span></th><th scope="col">Current tests</th><th scope="col" class="us">ReMoDose</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Scope</th><td>1 gene for 1 drug</td><td class="us">A full profile, valid for life</td></tr>
+            <tr><th scope="row">Variants</th><td>Known variants only</td><td class="us">Rare variants predicted by AI</td></tr>
+            <tr><th scope="row">Output</th><td>A PDF in the file</td><td class="us">An alert at prescription</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap cta-wrap">
+    <div class="cta">
+      <h2>The right drug, at the right dose, <span>the first time.</span></h2>
+      <div class="actions" style="margin-top:0"><a href="mailto:fouad.mohammed@etu.u-paris.fr,remi.hocquet-martin@etu.u-paris.fr?subject=ReMoDose" class="btn btn-teal">Bring ReMoDose to your hospital <span class="arrow" aria-hidden="true">→</span></a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <a href="index.html" class="logo" aria-label="ReMoDose home"><svg viewBox="0 0 26 26" aria-hidden="true"><rect width="26" height="26" rx="7" fill="#4FD1C5"/><path d="M8.5 5c0 6.5 9 9.5 9 16M17.5 5c0 6.5-9 9.5-9 16" stroke="#14213D" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M10 9h6M10 17h6" stroke="#14213D" stroke-width="1.6" stroke-linecap="round"/></svg><span class="logo-text">ReMo<span>Dose</span></span></a>
+      <p style="margin-top:14px; max-width:320px">A genetic passport for medicines. Sequence once, every prescription checked for life.</p>
+    </div>
+    <div>
+      <h4>Pages</h4>
+      <ul>
+        <li><a href="science.html">Science</a></li>
+        <li><a href="demo.html">Live demo</a></li>
+        <li><a href="business.html">Market &amp; business</a></li>
+        <li><a href="team.html">Team</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:fouad.mohammed@etu.u-paris.fr">fouad.mohammed@etu.u-paris.fr</a></li>
+        <li><a href="mailto:remi.hocquet-martin@etu.u-paris.fr">remi.hocquet-martin@etu.u-paris.fr</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <span>© 2026 ReMoDose · Paris · Student start-up project, MSc In Silico Drug Design, Université Paris Cité</span>
+    <span class="mono">Not CE-marked · For demonstration only</span>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>

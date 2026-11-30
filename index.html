@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ReMoDose — Same drug, same dose. Not the same DNA.</title>
+  <meta name="description" content="ReMoDose reads a patient’s drug-response genes once, and alerts the doctor at the exact moment a risky prescription is written.">
+  <meta name="theme-color" content="#14213D">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ReMoDose — Same drug, same dose. Not the same DNA.">
+  <meta property="og:description" content="ReMoDose reads a patient’s drug-response genes once, and alerts the doctor at the exact moment a risky prescription is written.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="index.html" class="logo" aria-label="ReMoDose home"><svg viewBox="0 0 26 26" aria-hidden="true"><rect width="26" height="26" rx="7" fill="#4FD1C5"/><path d="M8.5 5c0 6.5 9 9.5 9 16M17.5 5c0 6.5-9 9.5-9 16" stroke="#14213D" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M10 9h6M10 17h6" stroke="#14213D" stroke-width="1.6" stroke-linecap="round"/></svg><span class="logo-text">ReMo<span>Dose</span></span></a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav id="nav" class="nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="science.html">Science</a>
+      <a href="demo.html">Demo</a>
+      <a href="business.html">Business</a>
+      <a href="team.html">Team</a>
+      <a href="team.html#contact" class="btn btn-teal btn-sm">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="dark hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Pharmacogenomics · Clinical decision support</p>
+        <h1 class="h-xl">Same drug, same dose. <span class="coral">Not the same DNA.</span></h1>
+        <p class="lede">ReMoDose is a genetic passport for medicines. One saliva sample, sequenced once, and every future prescription is checked against the patient’s DNA, inside the doctor’s software.</p>
+        <div class="actions">
+          <a href="demo.html" class="btn btn-teal">Try the live demo <span class="arrow" aria-hidden="true">→</span></a>
+          <a href="business.html" class="btn btn-line">See the business case</a>
+        </div>
+      </div>
+      <div class="helix-wrap" aria-hidden="true">
+        <svg id="helix" class="helix" viewBox="0 0 400 460"></svg>
+        <div class="helix-tag"><b>DPYD c.1905+1G&gt;A</b>The enzyme can’t clear 5-FU. The standard dose becomes a toxic dose.</div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="stats" data-reveal>
+        <div class="stat"><p class="stat-num">≈ 200</p><p>deaths a year in France from 5-FU chemotherapy toxicity, before screening became mandatory in 2019</p></div>
+        <div class="stat"><p class="stat-num">100,000</p><p>patients treated with these chemotherapies every year in France</p></div>
+        <div class="stat stat-coral"><p class="stat-num">1 gene</p><p>for one family of drugs. For antidepressants, blood thinners and painkillers, almost nobody checks.</p></div>
+      </div>
+      <p class="source" style="margin-top:0; padding-bottom:40px">Sources: ANSM; French National Assembly, written question no. 9862. DPD deficiency screening mandatory in France since April 2019.</p>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="head">
+      <div>
+        <p class="eyebrow">An illustrative case</p>
+        <h2 class="h-lg">Marie, 58. Nothing was wrong with the prescription.</h2>
+      </div>
+      <p>The problem was in her DNA: a DPYD variant means her body can’t break down 5-FU. What if her doctor had known before the first dose?</p>
+    </div>
+    <div class="story" data-reveal>
+      <div class="track track-bad">
+        <h3>Today</h3>
+        <ol>
+          <li><span class="when">Day 0</span><div><p class="what">Standard 5-FU dose</p><p>Colon cancer. The same drug, at the same dose, thousands of patients receive every week.</p></div></li>
+          <li><span class="when">Day 10</span><div><p class="what">The drug builds up</p><p>White blood cells collapse, mouth ulcers, she can’t eat.</p></div></li>
+          <li><span class="when">Outcome</span><div><p class="what">Intensive care</p><p>An avoidable, life-threatening reaction.</p></div></li>
+        </ol>
+      </div>
+      <div class="track track-good">
+        <h3>With ReMoDose</h3>
+        <ol>
+          <li><span class="when">Day 0</span><div><p class="what">The file opens, the alert fires</p><p>DPYD variant flagged the moment the oncologist prescribes.</p></div></li>
+          <li><span class="when">Day 0</span><div><p class="what">Reduced starting dose</p><p>50% of the standard dose, following CPIC guidelines.</p></div></li>
+          <li><span class="when">Outcome</span><div><p class="what">No intensive care</p><p>Treatment continues, safely.</p></div></li>
+        </ol>
+      </div>
+    </div>
+    <p class="note">Marie is a composite case that illustrates DPYD-related toxicity. She is not a real patient.</p>
+  </section>
+
+  <section class="white">
+    <div class="wrap section">
+      <div class="head">
+        <div>
+          <p class="eyebrow">How it works</p>
+          <h2 class="h-lg">Sequence once.<br>Every prescription, for life.</h2>
+        </div>
+        <a href="science.html" class="link-arrow teal-ink">The science in detail <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+      <ol class="steps" data-reveal>
+        <li><div class="step-n">1</div><h3>One saliva sample</h3><p>Once in a lifetime, at the doctor’s office or the hospital.</p></li>
+        <li><div class="step-n">2</div><h3>Sequencing + AI</h3><p>We read the genes that control how drugs are processed. Our AI predicts the effect of rare variants, where today’s tests stop.</p>
+          <ul class="chips" aria-label="Genes"><li>DPYD</li><li>CYP2D6</li><li>CYP2C19</li><li>TPMT</li><li>HLA-B</li></ul></li>
+        <li><div class="step-n">3</div><h3>An alert at the right moment</h3><p>In the doctor’s software, right as they prescribe, with a dose or an alternative from CPIC guidelines.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="teasers" data-reveal>
+      <a class="teaser" href="demo.html"><p class="eyebrow" style="margin:0">Live demo</p><h3>Write a prescription, watch it get checked.</h3><p>Pick a drug and a genotype. See the alert and the dose change in real time.</p><span class="link-arrow">Open the demo <span class="arrow" aria-hidden="true">→</span></span></a>
+      <a class="teaser" href="science.html"><p class="eyebrow" style="margin:0">Science</p><h3>Where today’s tests stop.</h3><p>How structure modeling and docking predict what a rare variant does to an enzyme.</p><span class="link-arrow">Read the science <span class="arrow" aria-hidden="true">→</span></span></a>
+      <a class="teaser" href="business.html"><p class="eyebrow" style="margin:0">Business</p><h3>A $10B market, with a door already open.</h3><p>Market, competition, pricing and our €2M seed round.</p><span class="link-arrow">See the numbers <span class="arrow" aria-hidden="true">→</span></span></a>
+    </div>
+  </section>
+
+  <section class="wrap cta-wrap">
+    <div class="cta">
+      <h2>The right drug, at the right dose, <span>the first time.</span></h2>
+      <div class="actions" style="margin-top:0"><a href="mailto:fouad.mohammed@etu.u-paris.fr,remi.hocquet-martin@etu.u-paris.fr?subject=ReMoDose" class="btn btn-teal">Bring ReMoDose to your hospital <span class="arrow" aria-hidden="true">→</span></a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <a href="index.html" class="logo" aria-label="ReMoDose home"><svg viewBox="0 0 26 26" aria-hidden="true"><rect width="26" height="26" rx="7" fill="#4FD1C5"/><path d="M8.5 5c0 6.5 9 9.5 9 16M17.5 5c0 6.5-9 9.5-9 16" stroke="#14213D" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M10 9h6M10 17h6" stroke="#14213D" stroke-width="1.6" stroke-linecap="round"/></svg><span class="logo-text">ReMo<span>Dose</span></span></a>
+      <p style="margin-top:14px; max-width:320px">A genetic passport for medicines. Sequence once, every prescription checked for life.</p>
+    </div>
+    <div>
+      <h4>Pages</h4>
+      <ul>
+        <li><a href="science.html">Science</a></li>
+        <li><a href="demo.html">Live demo</a></li>
+        <li><a href="business.html">Market &amp; business</a></li>
+        <li><a href="team.html">Team</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:fouad.mohammed@etu.u-paris.fr">fouad.mohammed@etu.u-paris.fr</a></li>
+        <li><a href="mailto:remi.hocquet-martin@etu.u-paris.fr">remi.hocquet-martin@etu.u-paris.fr</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <span>© 2026 ReMoDose · Paris · Student start-up project, MSc In Silico Drug Design, Université Paris Cité</span>
+    <span class="mono">Not CE-marked · For demonstration only</span>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
