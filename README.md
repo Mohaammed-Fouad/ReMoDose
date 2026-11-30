@@ -21,20 +21,20 @@ Website for ReMoDose, a pharmacogenomics start-up concept: a genetic passport fo
 ```
 *.html               pages (static, no build step)
 assets/style.css     all styles
-assets/main.js       menu, scroll reveal, DNA helix animation
+assets/main.js       menu, scroll reveal
+assets/mol.js        animated 3D structure in the home hero
 assets/demo.js       demo logic (recommendations simplified from CPIC guidelines)
+assets/data/         dpd-5fu.js: chains A/B + ligands of PDB 1H7X (waters removed), bundled so it also works offline
+assets/vendor/       3Dmol.js 2.5.5 (BSD-3-Clause), self-hosted so the hero works without a CDN
 assets/favicon.svg   icon
 .nojekyll            serve files as-is on GitHub Pages
 ```
 
-No framework, no dependencies. Fonts (Space Grotesk, Inter, JetBrains Mono) load from Google Fonts.
+No framework and no build step. Fonts (Newsreader, IBM Plex Sans, IBM Plex Mono) load from Google Fonts.
 
 ## Run locally
 
-```bash
-python -m http.server 8000
-# open http://localhost:8000
-```
+Double-click `index.html`. Everything, including the 3D structure, works offline.
 
 ## Deploy on GitHub Pages
 
@@ -47,11 +47,13 @@ python -m http.server 8000
 - ANSM; French National Assembly, written question no. 9862 (5-FU toxicity, DPD screening mandatory since April 2019)
 - Mordor Intelligence, Pharmacogenomics Market (2025: $10.27B; 8.6% annual growth through 2031)
 - CPIC guidelines, https://cpicpgx.org
+- Structure: PDB 1H7X, pig dihydropyrimidine dehydrogenase (C671A) with NADPH and 5-fluorouracil. Dobritzsch D. et al., EMBO J. 2001;20:650–660. doi:10.1093/emboj/20.4.650
+- 3D rendering: 3Dmol.js (Rego & Koes, Bioinformatics 2015)
 
 ## Team
 
-- **Rémi Hocquet Martin**, Co-founder · Science and AI, remi.hocquet-martin@etu.u-paris.fr
-- **Mohammed Fouad**, Co-founder · Business and clinical partnerships, fouad.mohammed@etu.u-paris.fr
+- **Rémi Hocquet Martin**, Co-founder · Science and AI
+- **Mohammed Fouad**, Co-founder · Business and clinical partnerships
 
 ## License
 

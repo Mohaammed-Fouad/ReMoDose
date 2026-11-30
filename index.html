@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ReMoDose — Same drug, same dose. Not the same DNA.</title>
   <meta name="description" content="ReMoDose reads a patient’s drug-response genes once, and alerts the doctor at the exact moment a risky prescription is written.">
-  <meta name="theme-color" content="#14213D">
+  <meta name="theme-color" content="#161513">
   <meta property="og:type" content="website">
   <meta property="og:title" content="ReMoDose — Same drug, same dose. Not the same DNA.">
   <meta property="og:description" content="ReMoDose reads a patient’s drug-response genes once, and alerts the doctor at the exact moment a risky prescription is written.">
@@ -13,7 +13,7 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -21,7 +21,7 @@
 
 <header class="site-header">
   <div class="wrap header-inner">
-    <a href="index.html" class="logo" aria-label="ReMoDose home"><svg viewBox="0 0 26 26" aria-hidden="true"><rect width="26" height="26" rx="7" fill="#4FD1C5"/><path d="M8.5 5c0 6.5 9 9.5 9 16M17.5 5c0 6.5-9 9.5-9 16" stroke="#14213D" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M10 9h6M10 17h6" stroke="#14213D" stroke-width="1.6" stroke-linecap="round"/></svg><span class="logo-text">ReMo<span>Dose</span></span></a>
+    <a href="index.html" class="logo" aria-label="ReMoDose home"><svg viewBox="0 0 24 24" aria-hidden="true"><g transform="rotate(-45 12 12)"><rect x="2.5" y="7.5" width="19" height="9" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7.5h5a4.5 4.5 0 0 1 0 9h-5z" fill="#E2482F"/></g></svg><span class="logo-text">ReMo<span>Dose</span></span></a>
     <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <nav id="nav" class="nav" aria-label="Main">
       <a href="index.html" aria-current="page">Home</a>
@@ -29,7 +29,7 @@
       <a href="demo.html">Demo</a>
       <a href="business.html">Business</a>
       <a href="team.html">Team</a>
-      <a href="team.html#contact" class="btn btn-teal btn-sm">Contact</a>
+      <a href="demo.html" class="btn btn-teal btn-sm">Try the demo</a>
     </nav>
   </div>
 </header>
@@ -39,17 +39,25 @@
     <div class="wrap hero-grid">
       <div>
         <p class="eyebrow">Pharmacogenomics · Clinical decision support</p>
-        <h1 class="h-xl">Same drug, same dose. <span class="coral">Not the same DNA.</span></h1>
+        <h1 class="h-xl">Same drug, same dose. <em class="coral">Not the same DNA.</em></h1>
         <p class="lede">ReMoDose is a genetic passport for medicines. One saliva sample, sequenced once, and every future prescription is checked against the patient’s DNA, inside the doctor’s software.</p>
         <div class="actions">
           <a href="demo.html" class="btn btn-teal">Try the live demo <span class="arrow" aria-hidden="true">→</span></a>
           <a href="business.html" class="btn btn-line">See the business case</a>
         </div>
       </div>
-      <div class="helix-wrap" aria-hidden="true">
-        <svg id="helix" class="helix" viewBox="0 0 400 460"></svg>
-        <div class="helix-tag"><b>DPYD c.1905+1G&gt;A</b>The enzyme can’t clear 5-FU. The standard dose becomes a toxic dose.</div>
-      </div>
+      <figure class="mol" id="mol">
+        <div class="mol-stage" id="mol-stage" role="img" aria-label="Animated 3D structure of the DPD enzyme, encoded by the DPYD gene, with 5-fluorouracil bound in its active site"></div>
+        <div class="mol-ui">
+          <div class="mol-views" role="group" aria-label="Structure view">
+            <button type="button" data-view="whole" aria-pressed="true">Enzyme</button>
+            <button type="button" data-view="pocket" aria-pressed="false">5-FU pocket</button>
+            <button type="button" data-view="variant" aria-pressed="false">Variant site</button>
+          </div>
+          <button type="button" class="mol-play" id="mol-play" aria-label="Pause rotation">❚❚</button>
+        </div>
+        <figcaption class="mol-cap"><span id="mol-cap-text"><b>DPD</b>, the enzyme made by the DPYD gene, with the chemotherapy 5-FU (red) bound where it is broken down.</span> <span class="mono">PDB 1H7X</span></figcaption>
+      </figure>
     </div>
     <div class="wrap">
       <div class="stats" data-reveal>
@@ -119,7 +127,7 @@
   <section class="wrap cta-wrap">
     <div class="cta">
       <h2>The right drug, at the right dose, <span>the first time.</span></h2>
-      <div class="actions" style="margin-top:0"><a href="mailto:fouad.mohammed@etu.u-paris.fr,remi.hocquet-martin@etu.u-paris.fr?subject=ReMoDose" class="btn btn-teal">Bring ReMoDose to your hospital <span class="arrow" aria-hidden="true">→</span></a></div>
+      <div class="actions" style="margin-top:0"><a href="demo.html" class="btn btn-teal">Try the live demo <span class="arrow" aria-hidden="true">→</span></a></div>
     </div>
   </section>
 </main>
@@ -127,7 +135,7 @@
 <footer class="site-footer">
   <div class="wrap footer-inner">
     <div>
-      <a href="index.html" class="logo" aria-label="ReMoDose home"><svg viewBox="0 0 26 26" aria-hidden="true"><rect width="26" height="26" rx="7" fill="#4FD1C5"/><path d="M8.5 5c0 6.5 9 9.5 9 16M17.5 5c0 6.5-9 9.5-9 16" stroke="#14213D" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M10 9h6M10 17h6" stroke="#14213D" stroke-width="1.6" stroke-linecap="round"/></svg><span class="logo-text">ReMo<span>Dose</span></span></a>
+      <a href="index.html" class="logo" aria-label="ReMoDose home"><svg viewBox="0 0 24 24" aria-hidden="true"><g transform="rotate(-45 12 12)"><rect x="2.5" y="7.5" width="19" height="9" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7.5h5a4.5 4.5 0 0 1 0 9h-5z" fill="#E2482F"/></g></svg><span class="logo-text">ReMo<span>Dose</span></span></a>
       <p style="margin-top:14px; max-width:320px">A genetic passport for medicines. Sequence once, every prescription checked for life.</p>
     </div>
     <div>
@@ -139,13 +147,6 @@
         <li><a href="team.html">Team</a></li>
       </ul>
     </div>
-    <div>
-      <h4>Contact</h4>
-      <ul>
-        <li><a href="mailto:fouad.mohammed@etu.u-paris.fr">fouad.mohammed@etu.u-paris.fr</a></li>
-        <li><a href="mailto:remi.hocquet-martin@etu.u-paris.fr">remi.hocquet-martin@etu.u-paris.fr</a></li>
-      </ul>
-    </div>
   </div>
   <div class="wrap footer-base">
     <span>© 2026 ReMoDose · Paris · Student start-up project, MSc In Silico Drug Design, Université Paris Cité</span>
@@ -154,5 +155,8 @@
 </footer>
 
 <script src="assets/main.js"></script>
+<script src="assets/vendor/3Dmol-min.js"></script>
+<script src="assets/data/dpd-5fu.js"></script>
+<script src="assets/mol.js"></script>
 </body>
 </html>
